@@ -1,0 +1,85 @@
+[
+  {
+    "id": "pd-20261130-01",
+    "date": "2026-11-30",
+    "title": "Observability, Not Placement: A PyCPS-IDS Simulation Study of Edge, Fog, Cloud, and Hybrid Intrusion Detection in Smart-City IoT",
+    "authors": "Mustafa S. Aljumaily, Hayder Kareem Abd, Nawar S. Alseelawi",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2611.36602v1",
+    "url": "https://arxiv.org/abs/2611.36602v1",
+    "abstract": "Where should intrusion detection run in a smart-city IoT network: on the device, at the district gateway (fog), in the cloud, or across tiers? Recorded datasets cannot answer this, because they fix what each tier observes. PyCPS-IDS is an open-source Python discrete-event simulator that couples traf",
+    "highlights": [
+      "研究Observability, Not Placement: ...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测",
+      "轻量化"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261130-02",
+    "date": "2026-11-30",
+    "title": "Interpretable Reinforcement Learning for Industrial Park Energy Management with Heterogeneous Batteries under Demand Response",
+    "authors": "Meng Yuan, Tinghui Yan, Zhezhuang Xu",
+    "journal": "arXiv",
+    "field": "Energy",
+    "arxiv": "2611.35562v1",
+    "url": "https://arxiv.org/abs/2611.35562v1",
+    "abstract": "Industrial park dispatch must balance demand response (DR) revenue with office comfort, electric vehicle (EV) departure requirements and battery ageing. Neural policies complicate constraint enforcement and operator inspection. In this work, we propose an interpretable constrained deep reinforcement",
+    "highlights": [
+      "研究Interpretable Reinforcement Le...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "能源管理",
+      "强化学习"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261130-03",
+    "date": "2026-11-30",
+    "title": "Operationalizing Quantum Machine Learning for IoT Network Intrusion Detection",
+    "authors": "Domenico Ciuonzo, Idio Guarino, Alfredo Nascita, et al.",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2611.32314v1",
+    "url": "https://arxiv.org/abs/2611.32314v1",
+    "abstract": "The rapid growth of the Internet of Things (IoT) has increased networked systems' exposure to cyber threats, making Network Intrusion Detection Systems (NIDSs) essential for securing heterogeneous environments. While Deep Learning (DL) has shown strong performance in traffic analysis, Quantum Machin",
+    "highlights": [
+      "研究Operationalizing Quantum Machi...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261130-04",
+    "date": "2026-11-30",
+    "title": "Comparative Analysis of Machine Learning Classifiers for Lightweight IoT Intrusion Detection Using Feature Reduction",
+    "authors": "Shaker Nawasra",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2611.29869v1",
+    "url": "https://arxiv.org/abs/2611.29869v1",
+    "abstract": "Machine learning-based intrusion detection systems can improve IoT security, but high-dimensional traffic features and imbalanced datasets may reduce model reliability and deployment feasibility in resource-constrained environments. This study presents a lightweight binary IoT intrusion detection fr",
+    "highlights": [
+      "研究Comparative Analysis of Machin...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测",
+      "轻量化"
+    ],
+    "comment": "待详细分析"
+  }
+]
