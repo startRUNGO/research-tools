@@ -1,5 +1,47 @@
 [
   {
+    "id": "pd-20261202-01",
+    "date": "2026-12-02",
+    "title": "Observability, Not Placement: A PyCPS-IDS Simulation Study of Edge, Fog, Cloud, and Hybrid Intrusion Detection in Smart-City IoT",
+    "authors": "Mustafa S. Aljumaily, Hayder Kareem Abd, Nawar S. Alseelawi",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2611.36602v1",
+    "url": "https://arxiv.org/abs/2611.36602v1",
+    "abstract": "Where should intrusion detection run in a smart-city IoT network: on the device, at the district gateway (fog), in the cloud, or across tiers? Recorded datasets cannot answer this, because they fix what each tier observes. PyCPS-IDS is an open-source Python discrete-event simulator that couples traf",
+    "highlights": [
+      "研究Observability, Not Placement: ...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测",
+      "轻量化"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261202-02",
+    "date": "2026-12-02",
+    "title": "Interpretable Reinforcement Learning for Industrial Park Energy Management with Heterogeneous Batteries under Demand Response",
+    "authors": "Meng Yuan, Tinghui Yan, Zhezhuang Xu",
+    "journal": "arXiv",
+    "field": "Energy",
+    "arxiv": "2611.35562v1",
+    "url": "https://arxiv.org/abs/2611.35562v1",
+    "abstract": "Industrial park dispatch must balance demand response (DR) revenue with office comfort, electric vehicle (EV) departure requirements and battery ageing. Neural policies complicate constraint enforcement and operator inspection. In this work, we propose an interpretable constrained deep reinforcement",
+    "highlights": [
+      "研究Interpretable Reinforcement Le...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "能源管理",
+      "强化学习"
+    ],
+    "comment": "待详细分析"
+  },
+  {
     "id": "pd-20261201-01",
     "date": "2026-12-01",
     "title": "Observability, Not Placement: A PyCPS-IDS Simulation Study of Edge, Fog, Cloud, and Hybrid Intrusion Detection in Smart-City IoT",

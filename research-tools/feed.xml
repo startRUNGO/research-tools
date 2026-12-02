@@ -5,8 +5,36 @@
     <link>https://startrungo.github.io/research-tools/research-tools/#paper-digest</link>
     <description>Daily curated papers from top journals in Federated Learning, IoV Security, TinyML, Virtual Power Plant, and Energy Management.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:44:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:09:22 GMT</lastBuildDate>
     <atom:link href="https://startrungo.github.io/research-tools/research-tools/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Observability, Not Placement: A PyCPS-IDS Simulation Study of Edge, Fog, Cloud, and Hybrid Intrusion Detection in Smart-City IoT</title>
+      <link>https://arxiv.org/abs/2611.36602v1</link>
+      <guid>pd-20261202-01</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Where should intrusion detection run in a smart-city IoT network: on the device, at the district gateway (fog), in the cloud, or across tiers? Recorded datasets cannot answer this, because they fix what each tier observes. PyCPS-IDS is an open-source Python discrete-event simulator that couples traf
+
+• 研究Observability, Not Placement: ...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>Interpretable Reinforcement Learning for Industrial Park Energy Management with Heterogeneous Batteries under Demand Response</title>
+      <link>https://arxiv.org/abs/2611.35562v1</link>
+      <guid>pd-20261202-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Energy</category>
+      <description>Industrial park dispatch must balance demand response (DR) revenue with office comfort, electric vehicle (EV) departure requirements and battery ageing. Neural policies complicate constraint enforcement and operator inspection. In this work, we propose an interpretable constrained deep reinforcement
+
+• 研究Interpretable Reinforcement Le...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
     <item>
       <title>Observability, Not Placement: A PyCPS-IDS Simulation Study of Edge, Fog, Cloud, and Hybrid Intrusion Detection in Smart-City IoT</title>
       <link>https://arxiv.org/abs/2611.36602v1</link>
@@ -674,34 +702,6 @@
       <description>Virtual power plants (VPPs) are an effective solution for increasing the penetration of renewable energy sources (RES) in power systems. Moreover, VPPs can provide ancillary services if generators and loads are closely connected and properly coordinated. This aspect has been addressed in several stu
 
 • 研究Resource-Aware Rolling-Horizon...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Rank-Reliable Teacher-Guided Fitness Approximation for Expensive Evolutionary Optimization: A TinyML Architecture Search Study</title>
-      <link>https://arxiv.org/abs/2609.30553v1</link>
-      <guid>pd-20261117-16</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category>AI/ML</category>
-      <description>Expensive evolutionary search does not always need an exact fitness estimate for every candidate. It often needs a reliable answer to a simpler question: which candidate is better? We address this need through Teacher-Guided Learning NSGA-II (TGL-NSGA-II), a low-fidelity framework for constrained Ti
-
-• 研究Rank-Reliable Teacher-Guided F...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Reliable Federated TinyML Deployment for IoT Security</title>
-      <link>https://arxiv.org/abs/2609.27202v1</link>
-      <guid>pd-20261117-17</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>The growing deployment of Internet of Things (IoT) devices has increased the need for privacy-preserving intrusion detection systems that operate directly on resource-constrained hardware. Federated Learning enables collaborative model training without sharing raw data, but conventional federated mo
-
-• 研究Reliable Federated TinyML Depl...的新方法
 • 详见原文摘要
 • 具有一定创新性
 
