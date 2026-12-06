@@ -1,0 +1,65 @@
+[
+  {
+    "id": "pd-20261206-01",
+    "date": "2026-12-06",
+    "title": "Fed-LgDb: Loss-guided and Distance-based Client Selection for Robust IoV Federated Learning",
+    "authors": "Kasun Eranda Wijethilake, Adnan Mahmood, Yingxun Wang, et al.",
+    "journal": "arXiv",
+    "field": "AI/ML",
+    "arxiv": "2612.02523v1",
+    "url": "https://arxiv.org/abs/2612.02523v1",
+    "abstract": "The Internet of Vehicles (IoV) enables connected vehicles to collaboratively support intelligent transportation applications, i.e., cooperative perception, traffic prediction, and autonomous driving. Federated Learning (FL) is a promising paradigm for such networks, allowing vehicles to train global",
+    "highlights": [
+      "研究Fed-LgDb: Loss-guided and Dist...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "联邦学习",
+      "车联网"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261206-02",
+    "date": "2026-12-06",
+    "title": "An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks",
+    "authors": "Nguyen Thi My Binh, Dam Khac Quang Anh, Vu Xuan Hung, et al.",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.03245v1",
+    "url": "https://arxiv.org/abs/2612.03245v1",
+    "abstract": "Wireless Sensor Networks and the Internet of Things are increasingly vulnerable to routing attacks. Federated Learning (FL) enables collaborative training of intrusion detection models without sharing raw data; however, non-independent and non-identically distributed (Non-IID) data across edge devic",
+    "highlights": [
+      "研究An Adaptive Proximal Federated...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "联邦学习",
+      "入侵检测"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261206-03",
+    "date": "2026-12-06",
+    "title": "Energy-Aware Intrusion Detection Granularity for IoT Gateways",
+    "authors": "Huixue Han, Shangzhi Xu, Tao Liu, et al.",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.02529v1",
+    "url": "https://arxiv.org/abs/2612.02529v1",
+    "abstract": "As IoT deployments grow, network intrusion detection has become critical to edge security, and a gateway detector can output a binary alarm, an attack family, or a fine-grained attack class. Current studies evaluate these alternatives by predictive performance and, less often, latency and footprint.",
+    "highlights": [
+      "研究Energy-Aware Intrusion Detecti...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测",
+      "能源管理"
+    ],
+    "comment": "待详细分析"
+  }
+]
