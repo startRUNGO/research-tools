@@ -5,8 +5,92 @@
     <link>https://startrungo.github.io/research-tools/research-tools/#paper-digest</link>
     <description>Daily curated papers from top journals in Federated Learning, IoV Security, TinyML, Virtual Power Plant, and Energy Management.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:07:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:23:40 GMT</lastBuildDate>
     <atom:link href="https://startrungo.github.io/research-tools/research-tools/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection</title>
+      <link>https://arxiv.org/abs/2612.09677v1</link>
+      <guid>pd-20261208-01</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Accurate cyberattack classification is central to network security, yet centralized machine learning requires transmitting sensitive traffic logs to a single server, creating privacy and bandwidth risks. Federated Learning (FL) trains models locally, but hierarchical deployments introduce Non-IID he
+
+• 研究CLW-HFL: Task-Decomposed Hiera...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>Fed-LgDb: Loss-guided and Distance-based Client Selection for Robust IoV Federated Learning</title>
+      <link>https://arxiv.org/abs/2612.02523v1</link>
+      <guid>pd-20261208-02</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI/ML</category>
+      <description>The Internet of Vehicles (IoV) enables connected vehicles to collaboratively support intelligent transportation applications, i.e., cooperative perception, traffic prediction, and autonomous driving. Federated Learning (FL) is a promising paradigm for such networks, allowing vehicles to train global
+
+• 研究Fed-LgDb: Loss-guided and Dist...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>Deployment-Efficiency Claims in Federated IoT Intrusion Detection: Evidence, Complexity, and Cost Trade-offs</title>
+      <link>https://arxiv.org/abs/2612.11430v1</link>
+      <guid>pd-20261208-03</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Federated learning (FL) enables intrusion-detection models to be trained across distributed IoT and IIoT sites without centralizing raw traffic, but practical deployment depends on more than detection accuracy. In the FL-IDS literature, labels such as communication-efficient, lightweight, resource-a
+
+• 研究Deployment-Efficiency Claims i...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>IoT-PRISM: CICIoT2023, CICIoMT2024 and CIC IIoT 2025 Rebuilt from Their Packet Captures, with Sender-Derived Labels, Leakage-Controlled Splits and Flow Features for Intrusion Detection</title>
+      <link>https://arxiv.org/abs/2612.10484v1</link>
+      <guid>pd-20261208-04</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>CICIoT2023, CICIoMT2024 and CIC IIoT 2025 are widely used intrusion detection benchmarks for IoT, medical-IoT and industrial-IoT networks. The published features of CICIoT2023 and CICIoMT2024 suffer from inaccurate traffic labelling, data leakage and limited feature representation. This work rebuild
+
+• 研究IoT-PRISM: CICIoT2023, CICIoMT...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks</title>
+      <link>https://arxiv.org/abs/2612.03245v1</link>
+      <guid>pd-20261208-05</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Wireless Sensor Networks and the Internet of Things are increasingly vulnerable to routing attacks. Federated Learning (FL) enables collaborative training of intrusion detection models without sharing raw data; however, non-independent and non-identically distributed (Non-IID) data across edge devic
+
+• 研究An Adaptive Proximal Federated...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>Energy-Aware Intrusion Detection Granularity for IoT Gateways</title>
+      <link>https://arxiv.org/abs/2612.02529v1</link>
+      <guid>pd-20261208-06</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>As IoT deployments grow, network intrusion detection has become critical to edge security, and a gateway detector can output a binary alarm, an attack family, or a fine-grained attack class. Current studies evaluate these alternatives by predictive performance and, less often, latency and footprint.
+
+• 研究Energy-Aware Intrusion Detecti...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
     <item>
       <title>Fed-LgDb: Loss-guided and Distance-based Client Selection for Robust IoV Federated Learning</title>
       <link>https://arxiv.org/abs/2612.02523v1</link>
@@ -618,90 +702,6 @@
       <description>Intrusion Detection Systems (IDS) play a vital role in protecting modern network infrastructures. Although Federated Learning (FL) enables collaborative training without sharing raw network traffic, global models struggle with non-IID attack distributions. Moreover, practical security operations req
 
 • 研究Hierarchical Personalized Fede...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Who Gets the Grid Capacity? Allocating Dynamic Access Among Multiple Virtual Power Plants</title>
-      <link>https://arxiv.org/abs/2611.21981v1</link>
-      <guid>pd-20261120-02</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <category>VPP</category>
-      <description>Virtual power plants (VPPs) trade in the same wholesale market and share distribution lines and transformers, and uncoordinated, profit-maximizing VPPs can push a shared transformer past its thermal limit or drive a feeder voltage out of band. The utility, which only observes the front-of-the-meter 
-
-• 研究Who Gets the Grid Capacity? Al...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Hierarchical Personalized Federated Learning for Fine-Grained Intrusion Detection: A Multi-Class Analysis in Heterogeneous Attack Environments</title>
-      <link>https://arxiv.org/abs/2611.21970v1</link>
-      <guid>pd-20261118-01</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Intrusion Detection Systems (IDS) play a vital role in protecting modern network infrastructures. Although Federated Learning (FL) enables collaborative training without sharing raw network traffic, global models struggle with non-IID attack distributions. Moreover, practical security operations req
-
-• 研究Hierarchical Personalized Fede...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Who Gets the Grid Capacity? Allocating Dynamic Access Among Multiple Virtual Power Plants</title>
-      <link>https://arxiv.org/abs/2611.21981v1</link>
-      <guid>pd-20261118-02</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <category>VPP</category>
-      <description>Virtual power plants (VPPs) trade in the same wholesale market and share distribution lines and transformers, and uncoordinated, profit-maximizing VPPs can push a shared transformer past its thermal limit or drive a feeder voltage out of band. The utility, which only observes the front-of-the-meter 
-
-• 研究Who Gets the Grid Capacity? Al...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Towards Lightweight IoT Intrusion Detection: Feature Optimization and Explainable Machine Learning for Resource-Constrained Environment</title>
-      <link>https://arxiv.org/abs/2611.10707v1</link>
-      <guid>pd-20261117-01</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Machine learning-based intrusion detection systems (IDSs) can improve IoT security but often rely on large feature sets that increase computational overhead and limit deployment on resource-constrained devices. This paper presents a resource-efficient and explainable feature optimization framework f
-
-• 研究Towards Lightweight IoT Intrus...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Energy Measurement and Optimization of TinyML in Resource-Constrained Embedded Systems: A Systematic Mapping Study</title>
-      <link>https://arxiv.org/abs/2611.07264v1</link>
-      <guid>pd-20261117-02</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category>AI/ML</category>
-      <description>The rapid expansion of the Internet of Things (IoT) has increased the volume of data generated at the network edge, where many devices operate under severe memory, processing, and energy constraints. In this context, Tiny Machine Learning (TinyML) enables machine learning (ML) tasks to be executed o
-
-• 研究Energy Measurement and Optimiz...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>TinyML Hits the Memory Wall: A Benchmark of Ten Sub-Watt Edge Devices</title>
-      <link>https://arxiv.org/abs/2611.03392v1</link>
-      <guid>pd-20261117-03</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category>AI/ML</category>
-      <description>Neural network inference at the edge must fit tight energy budgets. Existing benchmarks compare few devices, do not report energy on a common basis, and omit the newest microcontrollers with an NPU or the 1 GHz Cortex-M85. Hardware-aware design also ranks networks by MAC count, yet no study has test
-
-• 研究TinyML Hits the Memory Wall: A...的新方法
 • 详见原文摘要
 • 具有一定创新性
 

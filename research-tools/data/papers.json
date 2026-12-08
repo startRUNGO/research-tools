@@ -1,5 +1,130 @@
 [
   {
+    "id": "pd-20261208-01",
+    "date": "2026-12-08",
+    "title": "CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection",
+    "authors": "Sepehr Ahmadi, Mahmood Ahmadi",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.09677v1",
+    "url": "https://arxiv.org/abs/2612.09677v1",
+    "abstract": "Accurate cyberattack classification is central to network security, yet centralized machine learning requires transmitting sensitive traffic logs to a single server, creating privacy and bandwidth risks. Federated Learning (FL) trains models locally, but hierarchical deployments introduce Non-IID he",
+    "highlights": [
+      "研究CLW-HFL: Task-Decomposed Hiera...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "联邦学习",
+      "入侵检测"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261208-02",
+    "date": "2026-12-08",
+    "title": "Fed-LgDb: Loss-guided and Distance-based Client Selection for Robust IoV Federated Learning",
+    "authors": "Kasun Eranda Wijethilake, Adnan Mahmood, Yingxun Wang, et al.",
+    "journal": "arXiv",
+    "field": "AI/ML",
+    "arxiv": "2612.02523v1",
+    "url": "https://arxiv.org/abs/2612.02523v1",
+    "abstract": "The Internet of Vehicles (IoV) enables connected vehicles to collaboratively support intelligent transportation applications, i.e., cooperative perception, traffic prediction, and autonomous driving. Federated Learning (FL) is a promising paradigm for such networks, allowing vehicles to train global",
+    "highlights": [
+      "研究Fed-LgDb: Loss-guided and Dist...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "联邦学习",
+      "车联网"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261208-03",
+    "date": "2026-12-08",
+    "title": "Deployment-Efficiency Claims in Federated IoT Intrusion Detection: Evidence, Complexity, and Cost Trade-offs",
+    "authors": "Shakib Komasi, Saadat Izadi, Mahmood Ahmadi",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.11430v1",
+    "url": "https://arxiv.org/abs/2612.11430v1",
+    "abstract": "Federated learning (FL) enables intrusion-detection models to be trained across distributed IoT and IIoT sites without centralizing raw traffic, but practical deployment depends on more than detection accuracy. In the FL-IDS literature, labels such as communication-efficient, lightweight, resource-a",
+    "highlights": [
+      "研究Deployment-Efficiency Claims i...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "联邦学习",
+      "入侵检测"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261208-04",
+    "date": "2026-12-08",
+    "title": "IoT-PRISM: CICIoT2023, CICIoMT2024 and CIC IIoT 2025 Rebuilt from Their Packet Captures, with Sender-Derived Labels, Leakage-Controlled Splits and Flow Features for Intrusion Detection",
+    "authors": "Hassan N. Noura, Ola Salman",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.10484v1",
+    "url": "https://arxiv.org/abs/2612.10484v1",
+    "abstract": "CICIoT2023, CICIoMT2024 and CIC IIoT 2025 are widely used intrusion detection benchmarks for IoT, medical-IoT and industrial-IoT networks. The published features of CICIoT2023 and CICIoMT2024 suffer from inaccurate traffic labelling, data leakage and limited feature representation. This work rebuild",
+    "highlights": [
+      "研究IoT-PRISM: CICIoT2023, CICIoMT...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261208-05",
+    "date": "2026-12-08",
+    "title": "An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks",
+    "authors": "Nguyen Thi My Binh, Dam Khac Quang Anh, Vu Xuan Hung, et al.",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.03245v1",
+    "url": "https://arxiv.org/abs/2612.03245v1",
+    "abstract": "Wireless Sensor Networks and the Internet of Things are increasingly vulnerable to routing attacks. Federated Learning (FL) enables collaborative training of intrusion detection models without sharing raw data; however, non-independent and non-identically distributed (Non-IID) data across edge devic",
+    "highlights": [
+      "研究An Adaptive Proximal Federated...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "联邦学习",
+      "入侵检测"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261208-06",
+    "date": "2026-12-08",
+    "title": "Energy-Aware Intrusion Detection Granularity for IoT Gateways",
+    "authors": "Huixue Han, Shangzhi Xu, Tao Liu, et al.",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.02529v1",
+    "url": "https://arxiv.org/abs/2612.02529v1",
+    "abstract": "As IoT deployments grow, network intrusion detection has become critical to edge security, and a gateway detector can output a binary alarm, an attack family, or a fine-grained attack class. Current studies evaluate these alternatives by predictive performance and, less often, latency and footprint.",
+    "highlights": [
+      "研究Energy-Aware Intrusion Detecti...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测",
+      "能源管理"
+    ],
+    "comment": "待详细分析"
+  },
+  {
     "id": "pd-20261207-01",
     "date": "2026-12-07",
     "title": "Fed-LgDb: Loss-guided and Distance-based Client Selection for Robust IoV Federated Learning",
