@@ -5,8 +5,64 @@
     <link>https://startrungo.github.io/research-tools/research-tools/#paper-digest</link>
     <description>Daily curated papers from top journals in Federated Learning, IoV Security, TinyML, Virtual Power Plant, and Energy Management.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:23:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:05:29 GMT</lastBuildDate>
     <atom:link href="https://startrungo.github.io/research-tools/research-tools/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection</title>
+      <link>https://arxiv.org/abs/2612.09677v1</link>
+      <guid>pd-20261209-01</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Accurate cyberattack classification is central to network security, yet centralized machine learning requires transmitting sensitive traffic logs to a single server, creating privacy and bandwidth risks. Federated Learning (FL) trains models locally, but hierarchical deployments introduce Non-IID he
+
+• 研究CLW-HFL: Task-Decomposed Hiera...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>Deployment-Efficiency Claims in Federated IoT Intrusion Detection: Evidence, Complexity, and Cost Trade-offs</title>
+      <link>https://arxiv.org/abs/2612.11430v1</link>
+      <guid>pd-20261209-02</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Federated learning (FL) enables intrusion-detection models to be trained across distributed IoT and IIoT sites without centralizing raw traffic, but practical deployment depends on more than detection accuracy. In the FL-IDS literature, labels such as communication-efficient, lightweight, resource-a
+
+• 研究Deployment-Efficiency Claims i...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>IoT-PRISM: CICIoT2023, CICIoMT2024 and CIC IIoT 2025 Rebuilt from Their Packet Captures, with Sender-Derived Labels, Leakage-Controlled Splits and Flow Features for Intrusion Detection</title>
+      <link>https://arxiv.org/abs/2612.10484v1</link>
+      <guid>pd-20261209-03</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>CICIoT2023, CICIoMT2024 and CIC IIoT 2025 are widely used intrusion detection benchmarks for IoT, medical-IoT and industrial-IoT networks. The published features of CICIoT2023 and CICIoMT2024 suffer from inaccurate traffic labelling, data leakage and limited feature representation. This work rebuild
+
+• 研究IoT-PRISM: CICIoT2023, CICIoMT...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks</title>
+      <link>https://arxiv.org/abs/2612.03245v1</link>
+      <guid>pd-20261209-04</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Wireless Sensor Networks and the Internet of Things are increasingly vulnerable to routing attacks. Federated Learning (FL) enables collaborative training of intrusion detection models without sharing raw data; however, non-independent and non-identically distributed (Non-IID) data across edge devic
+
+• 研究An Adaptive Proximal Federated...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
     <item>
       <title>CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection</title>
       <link>https://arxiv.org/abs/2612.09677v1</link>
@@ -642,62 +698,6 @@
       <link>https://arxiv.org/abs/2611.21970v1</link>
       <guid>pd-20261122-01</guid>
       <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Intrusion Detection Systems (IDS) play a vital role in protecting modern network infrastructures. Although Federated Learning (FL) enables collaborative training without sharing raw network traffic, global models struggle with non-IID attack distributions. Moreover, practical security operations req
-
-• 研究Hierarchical Personalized Fede...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Who Gets the Grid Capacity? Allocating Dynamic Access Among Multiple Virtual Power Plants</title>
-      <link>https://arxiv.org/abs/2611.21981v1</link>
-      <guid>pd-20261122-02</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <category>VPP</category>
-      <description>Virtual power plants (VPPs) trade in the same wholesale market and share distribution lines and transformers, and uncoordinated, profit-maximizing VPPs can push a shared transformer past its thermal limit or drive a feeder voltage out of band. The utility, which only observes the front-of-the-meter 
-
-• 研究Who Gets the Grid Capacity? Al...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Hierarchical Personalized Federated Learning for Fine-Grained Intrusion Detection: A Multi-Class Analysis in Heterogeneous Attack Environments</title>
-      <link>https://arxiv.org/abs/2611.21970v1</link>
-      <guid>pd-20261121-01</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Intrusion Detection Systems (IDS) play a vital role in protecting modern network infrastructures. Although Federated Learning (FL) enables collaborative training without sharing raw network traffic, global models struggle with non-IID attack distributions. Moreover, practical security operations req
-
-• 研究Hierarchical Personalized Fede...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Who Gets the Grid Capacity? Allocating Dynamic Access Among Multiple Virtual Power Plants</title>
-      <link>https://arxiv.org/abs/2611.21981v1</link>
-      <guid>pd-20261121-02</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <category>VPP</category>
-      <description>Virtual power plants (VPPs) trade in the same wholesale market and share distribution lines and transformers, and uncoordinated, profit-maximizing VPPs can push a shared transformer past its thermal limit or drive a feeder voltage out of band. The utility, which only observes the front-of-the-meter 
-
-• 研究Who Gets the Grid Capacity? Al...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Hierarchical Personalized Federated Learning for Fine-Grained Intrusion Detection: A Multi-Class Analysis in Heterogeneous Attack Environments</title>
-      <link>https://arxiv.org/abs/2611.21970v1</link>
-      <guid>pd-20261120-01</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <category>Security</category>
       <description>Intrusion Detection Systems (IDS) play a vital role in protecting modern network infrastructures. Although Federated Learning (FL) enables collaborative training without sharing raw network traffic, global models struggle with non-IID attack distributions. Moreover, practical security operations req
 
