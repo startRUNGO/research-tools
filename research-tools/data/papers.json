@@ -1,5 +1,66 @@
 [
   {
+    "id": "pd-20261214-01",
+    "date": "2026-12-14",
+    "title": "UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management",
+    "authors": "Hyungjun Ha, Aryan Chollera, Byunghoo Jung",
+    "journal": "arXiv",
+    "field": "AI/ML",
+    "arxiv": "2612.17790v1",
+    "url": "https://arxiv.org/abs/2612.17790v1",
+    "abstract": "Accurate and deployable Li-ion battery state-of-health (SOH) estimation is critical for safe and reliable operation in electric vehicles and other applications. Conventional model-based methods provide physical interpretability but remain sensitive to modeling assumptions and tuning, whereas many da",
+    "highlights": [
+      "研究UKF-Enhanced TinyML-based Onli...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "轻量化"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261214-02",
+    "date": "2026-12-14",
+    "title": "Deployment-Efficiency Claims in Federated IoT Intrusion Detection: Evidence, Complexity, and Cost Trade-offs",
+    "authors": "Shakib Komasi, Saadat Izadi, Mahmood Ahmadi",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.11430v1",
+    "url": "https://arxiv.org/abs/2612.11430v1",
+    "abstract": "Federated learning (FL) enables intrusion-detection models to be trained across distributed IoT and IIoT sites without centralizing raw traffic, but practical deployment depends on more than detection accuracy. In the FL-IDS literature, labels such as communication-efficient, lightweight, resource-a",
+    "highlights": [
+      "研究Deployment-Efficiency Claims i...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "联邦学习",
+      "入侵检测"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261214-03",
+    "date": "2026-12-14",
+    "title": "IoT-PRISM: CICIoT2023, CICIoMT2024 and CIC IIoT 2025 Rebuilt from Their Packet Captures, with Sender-Derived Labels, Leakage-Controlled Splits and Flow Features for Intrusion Detection",
+    "authors": "Hassan N. Noura, Ola Salman",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.10484v1",
+    "url": "https://arxiv.org/abs/2612.10484v1",
+    "abstract": "CICIoT2023, CICIoMT2024 and CIC IIoT 2025 are widely used intrusion detection benchmarks for IoT, medical-IoT and industrial-IoT networks. The published features of CICIoT2023 and CICIoMT2024 suffer from inaccurate traffic labelling, data leakage and limited feature representation. This work rebuild",
+    "highlights": [
+      "研究IoT-PRISM: CICIoT2023, CICIoMT...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测"
+    ],
+    "comment": "待详细分析"
+  },
+  {
     "id": "pd-20261213-01",
     "date": "2026-12-13",
     "title": "CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection",
