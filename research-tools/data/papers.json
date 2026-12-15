@@ -1,5 +1,47 @@
 [
   {
+    "id": "pd-20261215-01",
+    "date": "2026-12-15",
+    "title": "A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection",
+    "authors": "Chen Yuyin, Mohammad Riyaz Belgaum, Saad Ahmed Sazan, et al.",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.20305v1",
+    "url": "https://arxiv.org/abs/2612.20305v1",
+    "abstract": "Federated intrusion detection for Internet of Things (IoT) environments must address heterogeneous client data, malicious updates, auditability and operational overhead while retaining local training data. However, these factors are often evaluated separately, leaving limited evidence on their inter",
+    "highlights": [
+      "研究A Lightweight Blockchain-Assis...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "联邦学习",
+      "入侵检测",
+      "轻量化"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261215-02",
+    "date": "2026-12-15",
+    "title": "UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management",
+    "authors": "Hyungjun Ha, Aryan Chollera, Byunghoo Jung",
+    "journal": "arXiv",
+    "field": "AI/ML",
+    "arxiv": "2612.17790v1",
+    "url": "https://arxiv.org/abs/2612.17790v1",
+    "abstract": "Accurate and deployable Li-ion battery state-of-health (SOH) estimation is critical for safe and reliable operation in electric vehicles and other applications. Conventional model-based methods provide physical interpretability but remain sensitive to modeling assumptions and tuning, whereas many da",
+    "highlights": [
+      "研究UKF-Enhanced TinyML-based Onli...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "轻量化"
+    ],
+    "comment": "待详细分析"
+  },
+  {
     "id": "pd-20261214-01",
     "date": "2026-12-14",
     "title": "UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management",
