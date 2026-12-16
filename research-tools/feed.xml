@@ -5,8 +5,22 @@
     <link>https://startrungo.github.io/research-tools/research-tools/#paper-digest</link>
     <description>Daily curated papers from top journals in Federated Learning, IoV Security, TinyML, Virtual Power Plant, and Energy Management.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:52:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:59:05 GMT</lastBuildDate>
     <atom:link href="https://startrungo.github.io/research-tools/research-tools/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection</title>
+      <link>https://arxiv.org/abs/2612.20305v1</link>
+      <guid>pd-20261216-01</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Federated intrusion detection for Internet of Things (IoT) environments must address heterogeneous client data, malicious updates, auditability and operational overhead while retaining local training data. However, these factors are often evaluated separately, leaving limited evidence on their inter
+
+• 研究A Lightweight Blockchain-Assis...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
     <item>
       <title>A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection</title>
       <link>https://arxiv.org/abs/2612.20305v1</link>
@@ -688,20 +702,6 @@
       <description>The rapid growth of the Internet of Things (IoT) has increased networked systems' exposure to cyber threats, making Network Intrusion Detection Systems (NIDSs) essential for securing heterogeneous environments. While Deep Learning (DL) has shown strong performance in traffic analysis, Quantum Machin
 
 • 研究Operationalizing Quantum Machi...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Comparative Analysis of Machine Learning Classifiers for Lightweight IoT Intrusion Detection Using Feature Reduction</title>
-      <link>https://arxiv.org/abs/2611.29869v1</link>
-      <guid>pd-20261129-02</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Machine learning-based intrusion detection systems can improve IoT security, but high-dimensional traffic features and imbalanced datasets may reduce model reliability and deployment feasibility in resource-constrained environments. This study presents a lightweight binary IoT intrusion detection fr
-
-• 研究Comparative Analysis of Machin...的新方法
 • 详见原文摘要
 • 具有一定创新性
 
