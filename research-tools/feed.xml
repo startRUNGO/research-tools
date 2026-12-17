@@ -5,8 +5,78 @@
     <link>https://startrungo.github.io/research-tools/research-tools/#paper-digest</link>
     <description>Daily curated papers from top journals in Federated Learning, IoV Security, TinyML, Virtual Power Plant, and Energy Management.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:59:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:42:58 GMT</lastBuildDate>
     <atom:link href="https://startrungo.github.io/research-tools/research-tools/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection</title>
+      <link>https://arxiv.org/abs/2612.20305v1</link>
+      <guid>pd-20261217-01</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Federated intrusion detection for Internet of Things (IoT) environments must address heterogeneous client data, malicious updates, auditability and operational overhead while retaining local training data. However, these factors are often evaluated separately, leaving limited evidence on their inter
+
+• 研究A Lightweight Blockchain-Assis...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN</title>
+      <link>https://arxiv.org/abs/2612.26533v1</link>
+      <guid>pd-20261217-02</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI/ML</category>
+      <description>Bird populations are a key indicator of environmental health, yet they are usually monitored with smartphones or autonomous recorders whose audio is analysed only days or weeks later. This approach delays insight, produces large volumes of data and can capture human speech, which raises privacy conc
+
+• 研究A Solar-Powered TinyML Node fo...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>Towards Representative TinyML Benchmarks Through a Systematic Mapping of the Literature</title>
+      <link>https://arxiv.org/abs/2612.25585v1</link>
+      <guid>pd-20261217-03</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI/ML</category>
+      <description>Tiny Machine Learning (TinyML) runs machine learning models on microcontrollers, and its benchmarks steer what hardware and software are optimized for. A systematic mapping of 266 highly cited studies from 2021 to 2026, 191 eligible, characterizes the applications and models the field studies. Image
+
+• 研究Towards Representative TinyML ...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management</title>
+      <link>https://arxiv.org/abs/2612.17790v1</link>
+      <guid>pd-20261217-04</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI/ML</category>
+      <description>Accurate and deployable Li-ion battery state-of-health (SOH) estimation is critical for safe and reliable operation in electric vehicles and other applications. Conventional model-based methods provide physical interpretability but remain sensitive to modeling assumptions and tuning, whereas many da
+
+• 研究UKF-Enhanced TinyML-based Onli...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>A Network Calculus Framework for Worst-Case Adversarial Defense Guarantees in Lightweight Network Intrusion Detection Systems</title>
+      <link>https://arxiv.org/abs/2612.26068v1</link>
+      <guid>pd-20261217-05</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Machine-learning-based network intrusion detection systems (NIDS) are usually judged by recall and precision. These flow-count metrics can stay almost unchanged while the volume of undetected malicious traffic varies greatly. This paper bounds that volume in the worst case using network calculus. We
+
+• 研究A Network Calculus Framework f...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
     <item>
       <title>A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection</title>
       <link>https://arxiv.org/abs/2612.20305v1</link>
@@ -628,76 +698,6 @@
       <link>https://arxiv.org/abs/2611.32314v1</link>
       <guid>pd-20261201-03</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>The rapid growth of the Internet of Things (IoT) has increased networked systems' exposure to cyber threats, making Network Intrusion Detection Systems (NIDSs) essential for securing heterogeneous environments. While Deep Learning (DL) has shown strong performance in traffic analysis, Quantum Machin
-
-• 研究Operationalizing Quantum Machi...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Observability, Not Placement: A PyCPS-IDS Simulation Study of Edge, Fog, Cloud, and Hybrid Intrusion Detection in Smart-City IoT</title>
-      <link>https://arxiv.org/abs/2611.36602v1</link>
-      <guid>pd-20261130-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Where should intrusion detection run in a smart-city IoT network: on the device, at the district gateway (fog), in the cloud, or across tiers? Recorded datasets cannot answer this, because they fix what each tier observes. PyCPS-IDS is an open-source Python discrete-event simulator that couples traf
-
-• 研究Observability, Not Placement: ...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Interpretable Reinforcement Learning for Industrial Park Energy Management with Heterogeneous Batteries under Demand Response</title>
-      <link>https://arxiv.org/abs/2611.35562v1</link>
-      <guid>pd-20261130-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Energy</category>
-      <description>Industrial park dispatch must balance demand response (DR) revenue with office comfort, electric vehicle (EV) departure requirements and battery ageing. Neural policies complicate constraint enforcement and operator inspection. In this work, we propose an interpretable constrained deep reinforcement
-
-• 研究Interpretable Reinforcement Le...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Operationalizing Quantum Machine Learning for IoT Network Intrusion Detection</title>
-      <link>https://arxiv.org/abs/2611.32314v1</link>
-      <guid>pd-20261130-03</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>The rapid growth of the Internet of Things (IoT) has increased networked systems' exposure to cyber threats, making Network Intrusion Detection Systems (NIDSs) essential for securing heterogeneous environments. While Deep Learning (DL) has shown strong performance in traffic analysis, Quantum Machin
-
-• 研究Operationalizing Quantum Machi...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Comparative Analysis of Machine Learning Classifiers for Lightweight IoT Intrusion Detection Using Feature Reduction</title>
-      <link>https://arxiv.org/abs/2611.29869v1</link>
-      <guid>pd-20261130-04</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Machine learning-based intrusion detection systems can improve IoT security, but high-dimensional traffic features and imbalanced datasets may reduce model reliability and deployment feasibility in resource-constrained environments. This study presents a lightweight binary IoT intrusion detection fr
-
-• 研究Comparative Analysis of Machin...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Operationalizing Quantum Machine Learning for IoT Network Intrusion Detection</title>
-      <link>https://arxiv.org/abs/2611.32314v1</link>
-      <guid>pd-20261129-01</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <category>Security</category>
       <description>The rapid growth of the Internet of Things (IoT) has increased networked systems' exposure to cyber threats, making Network Intrusion Detection Systems (NIDSs) essential for securing heterogeneous environments. While Deep Learning (DL) has shown strong performance in traffic analysis, Quantum Machin
 
