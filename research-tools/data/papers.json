@@ -1,5 +1,86 @@
 [
   {
+    "id": "pd-20261220-01",
+    "date": "2026-12-20",
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "authors": "Bert Pyck, Jona Cappelle, Lieven De Strycker, et al.",
+    "journal": "arXiv",
+    "field": "AI/ML",
+    "arxiv": "2612.26533v1",
+    "url": "https://arxiv.org/abs/2612.26533v1",
+    "abstract": "Bird populations are a key indicator of environmental health, yet they are usually monitored with smartphones or autonomous recorders whose audio is analysed only days or weeks later. This approach delays insight, produces large volumes of data and can capture human speech, which raises privacy conc",
+    "highlights": [
+      "研究A Solar-Powered TinyML Node fo...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "轻量化"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261220-02",
+    "date": "2026-12-20",
+    "title": "Towards Representative TinyML Benchmarks Through a Systematic Mapping of the Literature",
+    "authors": "Camily Alves Eschiabel, Gabriel Luca Nazar",
+    "journal": "arXiv",
+    "field": "AI/ML",
+    "arxiv": "2612.25585v1",
+    "url": "https://arxiv.org/abs/2612.25585v1",
+    "abstract": "Tiny Machine Learning (TinyML) runs machine learning models on microcontrollers, and its benchmarks steer what hardware and software are optimized for. A systematic mapping of 266 highly cited studies from 2021 to 2026, 191 eligible, characterizes the applications and models the field studies. Image",
+    "highlights": [
+      "研究Towards Representative TinyML ...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "轻量化"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261220-03",
+    "date": "2026-12-20",
+    "title": "Confidence-Mapped Power Flexibility Region of Virtual Power Plant",
+    "authors": "Yuxiang Ying, Yifan Su, Bo Hu, et al.",
+    "journal": "arXiv",
+    "field": "VPP",
+    "arxiv": "2612.27734v1",
+    "url": "https://arxiv.org/abs/2612.27734v1",
+    "abstract": "Stochastic flexibility of a virtual power plant (VPP) is conventionally characterized by power flexibility regions (PFRs) constructed at prescribed confidence levels, which obscures confidence differences among operating points within the PFR and excludes potentially valuable operating points outsid",
+    "highlights": [
+      "研究Confidence-Mapped Power Flexib...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "虚拟电厂"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261220-04",
+    "date": "2026-12-20",
+    "title": "A Network Calculus Framework for Worst-Case Adversarial Defense Guarantees in Lightweight Network Intrusion Detection Systems",
+    "authors": "Md Mehedi Hasan, Rafiqul Islam, Quazi Mamun, et al.",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.26068v1",
+    "url": "https://arxiv.org/abs/2612.26068v1",
+    "abstract": "Machine-learning-based network intrusion detection systems (NIDS) are usually judged by recall and precision. These flow-count metrics can stay almost unchanged while the volume of undetected malicious traffic varies greatly. This paper bounds that volume in the worst case using network calculus. We",
+    "highlights": [
+      "研究A Network Calculus Framework f...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测",
+      "轻量化"
+    ],
+    "comment": "待详细分析"
+  },
+  {
     "id": "pd-20261219-01",
     "date": "2026-12-19",
     "title": "A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection",
