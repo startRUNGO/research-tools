@@ -1,0 +1,103 @@
+[
+  {
+    "id": "pd-20261223-01",
+    "date": "2026-12-23",
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "authors": "Bert Pyck, Jona Cappelle, Lieven De Strycker, et al.",
+    "journal": "arXiv",
+    "field": "AI/ML",
+    "arxiv": "2612.26533v1",
+    "url": "https://arxiv.org/abs/2612.26533v1",
+    "abstract": "Bird populations are a key indicator of environmental health, yet they are usually monitored with smartphones or autonomous recorders whose audio is analysed only days or weeks later. This approach delays insight, produces large volumes of data and can capture human speech, which raises privacy conc",
+    "highlights": [
+      "研究A Solar-Powered TinyML Node fo...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "轻量化"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261223-02",
+    "date": "2026-12-23",
+    "title": "A Residential Heat-Pump Virtual Power Plant: Scalable Flexibility Aggregation and Dispatch for Wholesale Markets",
+    "authors": "Thijs Peirelinck, Gargya Gokhale, Jonas Van Gompel, et al.",
+    "journal": "arXiv",
+    "field": "VPP",
+    "arxiv": "2612.31039v1",
+    "url": "https://arxiv.org/abs/2612.31039v1",
+    "abstract": "Power systems with a growing share of intermittent renewable generation need increasing amounts of flexibility. Heat pumps create such a resource: the thermal inertia of buildings allows the heat pump's consumption to be shifted in time without sacrificing comfort. This flexibility can be exploited ",
+    "highlights": [
+      "研究A Residential Heat-Pump Virtua...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "虚拟电厂"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261223-03",
+    "date": "2026-12-23",
+    "title": "Confidence-Mapped Power Flexibility Region of Virtual Power Plant",
+    "authors": "Yuxiang Ying, Yifan Su, Bo Hu, et al.",
+    "journal": "arXiv",
+    "field": "VPP",
+    "arxiv": "2612.27734v1",
+    "url": "https://arxiv.org/abs/2612.27734v1",
+    "abstract": "Stochastic flexibility of a virtual power plant (VPP) is conventionally characterized by power flexibility regions (PFRs) constructed at prescribed confidence levels, which obscures confidence differences among operating points within the PFR and excludes potentially valuable operating points outsid",
+    "highlights": [
+      "研究Confidence-Mapped Power Flexib...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "虚拟电厂"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261223-04",
+    "date": "2026-12-23",
+    "title": "Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks",
+    "authors": "Alireza Mohammadi, Ali Yavari",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.31686v1",
+    "url": "https://arxiv.org/abs/2612.31686v1",
+    "abstract": "Machine-learning intrusion detection systems (IDSs) for IoT networks are increasingly paired with conformal prediction to produce distribution-free prediction sets and route ambiguous traffic to analysts. The established safeguard for rare attacks is class-conditional (Mondrian) calibration at the a",
+    "highlights": [
+      "研究Hidden sub-type failures in co...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261223-05",
+    "date": "2026-12-23",
+    "title": "A Network Calculus Framework for Worst-Case Adversarial Defense Guarantees in Lightweight Network Intrusion Detection Systems",
+    "authors": "Md Mehedi Hasan, Rafiqul Islam, Quazi Mamun, et al.",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.26068v1",
+    "url": "https://arxiv.org/abs/2612.26068v1",
+    "abstract": "Machine-learning-based network intrusion detection systems (NIDS) are usually judged by recall and precision. These flow-count metrics can stay almost unchanged while the volume of undetected malicious traffic varies greatly. This paper bounds that volume in the worst case using network calculus. We",
+    "highlights": [
+      "研究A Network Calculus Framework f...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测",
+      "轻量化"
+    ],
+    "comment": "待详细分析"
+  }
+]
