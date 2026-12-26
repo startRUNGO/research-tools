@@ -1,0 +1,43 @@
+[
+  {
+    "id": "pd-20261226-01",
+    "date": "2026-12-26",
+    "title": "RL4BEM: a Reinforcement Learning Framework for Building Energy Management",
+    "authors": "Tiziano Tezze, Alessandro Farinelli, Alberto Castellini",
+    "journal": "arXiv",
+    "field": "Energy",
+    "arxiv": "2612.41278v1",
+    "url": "https://arxiv.org/abs/2612.41278v1",
+    "abstract": "Hybrid energy systems, such as multi-source heat pumps, can improve HVAC and Building Energy Management (BEM) efficiency by exploiting renewable energy sources. However, their availability may depend on several variable conditions, such as weather, which introduce substantial uncertainty. Reinforcem",
+    "highlights": [
+      "研究RL4BEM: a Reinforcement Learni...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "能源管理",
+      "强化学习"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20261226-02",
+    "date": "2026-12-26",
+    "title": "LLM-Assisted Resource-Aware Online AutoML for IoT Intrusion Detection",
+    "authors": "Fatemeh Dehrouyeh, Li Yang, Abdallah Shami",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.40143v1",
+    "url": "https://arxiv.org/abs/2612.40143v1",
+    "abstract": "IoT intrusion detection systems (IDS) must detect evolving attacks in real time while operating under strict latency and memory constraints at edge nodes and gateways. Online learning supports incremental model updating for streaming traffic, but designing an effective resource-aware online intrusio",
+    "highlights": [
+      "研究LLM-Assisted Resource-Aware On...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测"
+    ],
+    "comment": "待详细分析"
+  }
+]
