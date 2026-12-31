@@ -5,8 +5,78 @@
     <link>https://startrungo.github.io/research-tools/research-tools/#paper-digest</link>
     <description>Daily curated papers from top journals in Federated Learning, IoV Security, TinyML, Virtual Power Plant, and Energy Management.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:25:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:29:40 GMT</lastBuildDate>
     <atom:link href="https://startrungo.github.io/research-tools/research-tools/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>EGAT-KAN: Edge-Aware Graph Attention Kolmogorov-Arnold Network for Intrusion Detection</title>
+      <link>https://arxiv.org/abs/2612.43469v1</link>
+      <guid>pd-20261231-01</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>As large-scale and dynamic IoT networks continue to grow, detecting malicious network activity remains challenging because attacks are often expressed through patterns of related communications rather than isolated flows. Many existing intrusion detection methods treat flows independently and theref
+
+• 研究EGAT-KAN: Edge-Aware Graph Att...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>RL4BEM: a Reinforcement Learning Framework for Building Energy Management</title>
+      <link>https://arxiv.org/abs/2612.41278v1</link>
+      <guid>pd-20261231-02</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Energy</category>
+      <description>Hybrid energy systems, such as multi-source heat pumps, can improve HVAC and Building Energy Management (BEM) efficiency by exploiting renewable energy sources. However, their availability may depend on several variable conditions, such as weather, which introduce substantial uncertainty. Reinforcem
+
+• 研究RL4BEM: a Reinforcement Learni...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>TinyCAN-LLM: A Lightweight Language Model Framework for CAN Bus Intrusion Detection in Internet of Vehicles</title>
+      <link>https://arxiv.org/abs/2612.44823v1</link>
+      <guid>pd-20261231-03</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>The Internet of Vehicles (IoV) relies on secure invehicle and vehicle-to-infrastructure communication to support connected vehicular services. However, the Controller Area Network (CAN) bus remains vulnerable to cyberattacks that can compromise the reliability of vehicular operations. Although conve
+
+• 研究TinyCAN-LLM: A Lightweight Lan...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>What the Explanation Gives Away: Measuring Disclosure in Alert-Attached Attributions for IoT Intrusion Detection</title>
+      <link>https://arxiv.org/abs/2612.41728v1</link>
+      <guid>pd-20261231-04</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>An explanation attached to an IoT intrusion alert can disclose which device produced the traffic, and shrinking the payload does not prevent it. With random forest recipients on N-BaIoT, a 16-byte release of the attribution vector identifies the originating device with a balanced accuracy of 0.771-0
+
+• 研究What the Explanation Gives Awa...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>LLM-Assisted Resource-Aware Online AutoML for IoT Intrusion Detection</title>
+      <link>https://arxiv.org/abs/2612.40143v1</link>
+      <guid>pd-20261231-05</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>IoT intrusion detection systems (IDS) must detect evolving attacks in real time while operating under strict latency and memory constraints at edge nodes and gateways. Online learning supports incremental model updating for streaming traffic, but designing an effective resource-aware online intrusio
+
+• 研究LLM-Assisted Resource-Aware On...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
     <item>
       <title>EGAT-KAN: Edge-Aware Graph Attention Kolmogorov-Arnold Network for Intrusion Detection</title>
       <link>https://arxiv.org/abs/2612.43469v1</link>
@@ -632,76 +702,6 @@
       <description>Tiny Machine Learning (TinyML) runs machine learning models on microcontrollers, and its benchmarks steer what hardware and software are optimized for. A systematic mapping of 266 highly cited studies from 2021 to 2026, 191 eligible, characterizes the applications and models the field studies. Image
 
 • 研究Towards Representative TinyML ...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management</title>
-      <link>https://arxiv.org/abs/2612.17790v1</link>
-      <guid>pd-20261218-04</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI/ML</category>
-      <description>Accurate and deployable Li-ion battery state-of-health (SOH) estimation is critical for safe and reliable operation in electric vehicles and other applications. Conventional model-based methods provide physical interpretability but remain sensitive to modeling assumptions and tuning, whereas many da
-
-• 研究UKF-Enhanced TinyML-based Onli...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Confidence-Mapped Power Flexibility Region of Virtual Power Plant</title>
-      <link>https://arxiv.org/abs/2612.27734v1</link>
-      <guid>pd-20261218-05</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>VPP</category>
-      <description>Stochastic flexibility of a virtual power plant (VPP) is conventionally characterized by power flexibility regions (PFRs) constructed at prescribed confidence levels, which obscures confidence differences among operating points within the PFR and excludes potentially valuable operating points outsid
-
-• 研究Confidence-Mapped Power Flexib...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>A Network Calculus Framework for Worst-Case Adversarial Defense Guarantees in Lightweight Network Intrusion Detection Systems</title>
-      <link>https://arxiv.org/abs/2612.26068v1</link>
-      <guid>pd-20261218-06</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Machine-learning-based network intrusion detection systems (NIDS) are usually judged by recall and precision. These flow-count metrics can stay almost unchanged while the volume of undetected malicious traffic varies greatly. This paper bounds that volume in the worst case using network calculus. We
-
-• 研究A Network Calculus Framework f...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection</title>
-      <link>https://arxiv.org/abs/2612.20305v1</link>
-      <guid>pd-20261217-01</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Security</category>
-      <description>Federated intrusion detection for Internet of Things (IoT) environments must address heterogeneous client data, malicious updates, auditability and operational overhead while retaining local training data. However, these factors are often evaluated separately, leaving limited evidence on their inter
-
-• 研究A Lightweight Blockchain-Assis...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN</title>
-      <link>https://arxiv.org/abs/2612.26533v1</link>
-      <guid>pd-20261217-02</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI/ML</category>
-      <description>Bird populations are a key indicator of environmental health, yet they are usually monitored with smartphones or autonomous recorders whose audio is analysed only days or weeks later. This approach delays insight, produces large volumes of data and can capture human speech, which raises privacy conc
-
-• 研究A Solar-Powered TinyML Node fo...的新方法
 • 详见原文摘要
 • 具有一定创新性
 
