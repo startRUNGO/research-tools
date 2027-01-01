@@ -1,0 +1,85 @@
+[
+  {
+    "id": "pd-20270101-01",
+    "date": "2027-01-01",
+    "title": "EGAT-KAN: Edge-Aware Graph Attention Kolmogorov-Arnold Network for Intrusion Detection",
+    "authors": "Devashish Chaudhary, Sutharshan Rajasegarar, Shiva Raj Pokhrel",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.43469v1",
+    "url": "https://arxiv.org/abs/2612.43469v1",
+    "abstract": "As large-scale and dynamic IoT networks continue to grow, detecting malicious network activity remains challenging because attacks are often expressed through patterns of related communications rather than isolated flows. Many existing intrusion detection methods treat flows independently and theref",
+    "highlights": [
+      "研究EGAT-KAN: Edge-Aware Graph Att...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测",
+      "轻量化"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20270101-02",
+    "date": "2027-01-01",
+    "title": "Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection",
+    "authors": "Thi Thu Hang Nguyen, Chien Trinh Nguyen, Khac-Tuan Nguyen, et al.",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.50930v1",
+    "url": "https://arxiv.org/abs/2612.50930v1",
+    "abstract": "Unsupervised intrusion detectors for the Internet of Things (IoT) often use the recent traffic history of a device to evaluate a new flow. In an infected device, attack flows contaminate this history. In this paper, we investigate the impact of this contamination and propose a context-free admission",
+    "highlights": [
+      "研究Impact of Attack-Contaminated ...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20270101-03",
+    "date": "2027-01-01",
+    "title": "TinyCAN-LLM: A Lightweight Language Model Framework for CAN Bus Intrusion Detection in Internet of Vehicles",
+    "authors": "Abdelaziz Amara Korba, Raja Wasseem Anwar",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.44823v1",
+    "url": "https://arxiv.org/abs/2612.44823v1",
+    "abstract": "The Internet of Vehicles (IoV) relies on secure invehicle and vehicle-to-infrastructure communication to support connected vehicular services. However, the Controller Area Network (CAN) bus remains vulnerable to cyberattacks that can compromise the reliability of vehicular operations. Although conve",
+    "highlights": [
+      "研究TinyCAN-LLM: A Lightweight Lan...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测",
+      "车联网",
+      "轻量化"
+    ],
+    "comment": "待详细分析"
+  },
+  {
+    "id": "pd-20270101-04",
+    "date": "2027-01-01",
+    "title": "What the Explanation Gives Away: Measuring Disclosure in Alert-Attached Attributions for IoT Intrusion Detection",
+    "authors": "Abdurrahman Tolay",
+    "journal": "arXiv",
+    "field": "Security",
+    "arxiv": "2612.41728v1",
+    "url": "https://arxiv.org/abs/2612.41728v1",
+    "abstract": "An explanation attached to an IoT intrusion alert can disclose which device produced the traffic, and shrinking the payload does not prevent it. With random forest recipients on N-BaIoT, a 16-byte release of the attribution vector identifies the originating device with a balanced accuracy of 0.771-0",
+    "highlights": [
+      "研究What the Explanation Gives Awa...的新方法",
+      "详见原文摘要",
+      "具有一定创新性"
+    ],
+    "tags": [
+      "入侵检测"
+    ],
+    "comment": "待详细分析"
+  }
+]
