@@ -5,8 +5,50 @@
     <link>https://startrungo.github.io/research-tools/research-tools/#paper-digest</link>
     <description>Daily curated papers from top journals in Federated Learning, IoV Security, TinyML, Virtual Power Plant, and Energy Management.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:44:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:16:51 GMT</lastBuildDate>
     <atom:link href="https://startrungo.github.io/research-tools/research-tools/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>EGAT-KAN: Edge-Aware Graph Attention Kolmogorov-Arnold Network for Intrusion Detection</title>
+      <link>https://arxiv.org/abs/2612.43469v1</link>
+      <guid>pd-20270102-01</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>As large-scale and dynamic IoT networks continue to grow, detecting malicious network activity remains challenging because attacks are often expressed through patterns of related communications rather than isolated flows. Many existing intrusion detection methods treat flows independently and theref
+
+• 研究EGAT-KAN: Edge-Aware Graph Att...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection</title>
+      <link>https://arxiv.org/abs/2612.50930v1</link>
+      <guid>pd-20270102-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>Unsupervised intrusion detectors for the Internet of Things (IoT) often use the recent traffic history of a device to evaluate a new flow. In an infected device, attack flows contaminate this history. In this paper, we investigate the impact of this contamination and propose a context-free admission
+
+• 研究Impact of Attack-Contaminated ...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
+    <item>
+      <title>TinyCAN-LLM: A Lightweight Language Model Framework for CAN Bus Intrusion Detection in Internet of Vehicles</title>
+      <link>https://arxiv.org/abs/2612.44823v1</link>
+      <guid>pd-20270102-03</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Security</category>
+      <description>The Internet of Vehicles (IoV) relies on secure invehicle and vehicle-to-infrastructure communication to support connected vehicular services. However, the Controller Area Network (CAN) bus remains vulnerable to cyberattacks that can compromise the reliability of vehicular operations. Although conve
+
+• 研究TinyCAN-LLM: A Lightweight Lan...的新方法
+• 详见原文摘要
+• 具有一定创新性
+
+待详细分析</description>
+    </item>
     <item>
       <title>EGAT-KAN: Edge-Aware Graph Attention Kolmogorov-Arnold Network for Intrusion Detection</title>
       <link>https://arxiv.org/abs/2612.43469v1</link>
@@ -660,48 +702,6 @@
       <description>Federated intrusion detection for Internet of Things (IoT) environments must address heterogeneous client data, malicious updates, auditability and operational overhead while retaining local training data. However, these factors are often evaluated separately, leaving limited evidence on their inter
 
 • 研究A Lightweight Blockchain-Assis...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN</title>
-      <link>https://arxiv.org/abs/2612.26533v1</link>
-      <guid>pd-20261219-02</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI/ML</category>
-      <description>Bird populations are a key indicator of environmental health, yet they are usually monitored with smartphones or autonomous recorders whose audio is analysed only days or weeks later. This approach delays insight, produces large volumes of data and can capture human speech, which raises privacy conc
-
-• 研究A Solar-Powered TinyML Node fo...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Towards Representative TinyML Benchmarks Through a Systematic Mapping of the Literature</title>
-      <link>https://arxiv.org/abs/2612.25585v1</link>
-      <guid>pd-20261219-03</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <category>AI/ML</category>
-      <description>Tiny Machine Learning (TinyML) runs machine learning models on microcontrollers, and its benchmarks steer what hardware and software are optimized for. A systematic mapping of 266 highly cited studies from 2021 to 2026, 191 eligible, characterizes the applications and models the field studies. Image
-
-• 研究Towards Representative TinyML ...的新方法
-• 详见原文摘要
-• 具有一定创新性
-
-待详细分析</description>
-    </item>
-    <item>
-      <title>Confidence-Mapped Power Flexibility Region of Virtual Power Plant</title>
-      <link>https://arxiv.org/abs/2612.27734v1</link>
-      <guid>pd-20261219-04</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <category>VPP</category>
-      <description>Stochastic flexibility of a virtual power plant (VPP) is conventionally characterized by power flexibility regions (PFRs) constructed at prescribed confidence levels, which obscures confidence differences among operating points within the PFR and excludes potentially valuable operating points outsid
-
-• 研究Confidence-Mapped Power Flexib...的新方法
 • 详见原文摘要
 • 具有一定创新性
 
